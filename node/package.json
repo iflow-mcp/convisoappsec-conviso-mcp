@@ -32,7 +32,7 @@
   "homepage": "https://github.com/convisoappsec/conviso-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.28.0",
-    "axios": "^1.13.5",
+    "axios": "^1.15.0",
     "dotenv": "^16.6.1"
   }
 }
