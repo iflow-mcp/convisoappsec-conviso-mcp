@@ -1,5 +1,5 @@
 {
-  "name": "@convisoappsec/mcp",
+  "name": "@iflow-mcp/convisoappsec-conviso-mcp",
   "version": "0.2.4",
   "description": "MCP Server for Conviso Platform integration",
   "main": "src/conviso_mcp/server.js",
@@ -9,7 +9,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "bin": {
-    "conviso-mcp": "src/conviso_mcp/server.js"
+    "iflow-mcp-convisoappsec-conviso-mcp": "src/conviso_mcp/server.js"
   },
   "repository": {
     "type": "git",
